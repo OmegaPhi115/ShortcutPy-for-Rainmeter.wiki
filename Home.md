@@ -1,0 +1,1 @@
+Welcome to the ShortcutPy-for-Rainmeter wiki!
